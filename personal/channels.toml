@@ -1,0 +1,189 @@
+[settings]
+exclude_categories = ["movies", "sports", "shop", "religious", "xxx"]
+exclude_countries = ["RU", "BY"]
+concurrency = 20
+per_host = 4
+timeout = 10
+cache_ttl_hours = 12
+
+[[group]]
+title = "🇺🇦 Україна"
+channels = [
+  { id = "1Plus1Ukraina.ua", name = "1+1 Україна" },
+  { id = "1Plus1International.ua", name = "1+1 International" },
+  { id = "2Plus2.ua", name = "2+2" },
+  { id = "ICTV.ua", name = "ICTV" },
+  { id = "ICTV2.ua", name = "ICTV2" },
+  { id = "STB.ua", name = "СТБ" },
+  { id = "Inter.ua", name = "Інтер" },
+  { id = "TET.ua", name = "ТЕТ" },
+  { id = "NovyiChannel.ua", name = "Новий канал" },
+  { id = "NTN.ua", name = "НТН" },
+  { id = "K1.ua", name = "K1" },
+  { id = "K2.ua", name = "K2" },
+  { id = "Mega.ua", name = "Мега" },
+  { id = "Pershyi.ua", name = "Перший" },
+  { id = "SuspilneKultura.ua", name = "Суспільне Культура" },
+  { id = "SuspilneKyiv.ua", name = "Суспільне Київ" },
+  { id = "OTSE.ua", name = "ОЦЕ" },
+  { id = "Zoom.ua", name = "Zoom" },
+  { id = "OnePlanet.ua", name = "One Planet" },
+  { id = "SvitPlus.ua", name = "Світ+" },
+  { id = "PLUSPLUS.ua", name = "ПлюсПлюс" },
+  { id = "PixelTV.ua", name = "Піксель" },
+  { id = "NikiKids.ua", name = "Niki Kids" },
+  { id = "ChemodanTV.ua", name = "Чемодан TV" },
+  { id = "EkoTV.ua", name = "Еко TV" },
+  { id = "HistoryUkraine.ua", name = "History Ukraine" },
+  { id = "ViasatHistory.ua", name = "Viasat History" },
+  { id = "ViasatExplore.ua", name = "Viasat Explore" },
+]
+
+[[group]]
+title = "📰 Новини"
+channels = [
+  { id = "1Plus1Marafon.ua", name = "Єдині новини (1+1 Марафон)" },
+  { id = "24Kanal.ua", name = "24 Канал" },
+  { names = ["5 Kanal", "5 канал"], name = "5 канал" },
+  { id = "EspresoTV.ua", name = "Еспресо" },
+  { id = "Kyiv.ua", name = "Київ" },
+  { id = "RadaTV.ua", name = "Рада" },
+  { id = "NovynyLive.ua", name = "Новини.LIVE" },
+  { id = "ObozrevatelTV.ua", name = "Обозреватель" },
+  { names = ["Apostrof TV", "Апостроф TV"], name = "Апостроф TV" },
+  { id = "ArmyTV.ua", name = "Армія TV" },
+  { id = "IUAtv.ua", name = "I-UA.tv" },
+  { id = "tagesschau24.de" },
+  { id = "phoenix.de" },
+  { id = "WELT.de" },
+  { id = "ntv.de" },
+  { id = "DW.de", langs = ["eng"], name = "DW English" },
+  { id = "EuronewsEnglish.fr", name = "Euronews English" },
+  { id = "EuronewsGerman.fr", name = "Euronews Deutsch" },
+  { id = "France24.fr", langs = ["eng"], name = "France 24 English" },
+  { id = "BBCNews.uk", name = "BBC News" },
+  { id = ["SkyNews.uk", "SkyNews.ie"], name = "Sky News" },
+  { id = "AlJazeera.qa", langs = ["eng"], name = "Al Jazeera English" },
+  { id = "CNNInternational.us", name = "CNN International" },
+]
+
+[[group]]
+title = "🇩🇪 Deutschland"
+channels = [
+  "DasErste.de", "ZDF.de", "3sat.de",
+  { id = "arte.de", langs = ["deu"] },
+  "ZDFneo.de", "ZDFinfo.de", "ARDalpha.de", "KiKA.de",
+  "BRFernsehen.de", "hrfernsehen.de", "MDRFernsehen.de", "NDRFernsehen.de",
+  "rbbFernsehen.de", "SRFernsehen.de",
+  { id = ["SWRFernsehenBadenWurttemberg.de", "SWRFernsehenRheinlandPfalz.de", "SWRFernsehenHD.de"], name = "SWR Fernsehen" },
+  "WDRFernsehen.de", "RadioBremenFernsehen.de",
+  "ProSieben.de", "RTL.de", "VOX.de", "sixx.de", "kabeleins.de", "RTLZwei.de",
+  "SAT1.de", "SAT1Gold.de", "ProSiebenMaxx.de", "TELE5.de", "Nitro.de", "RTLup.de",
+  "Voxup.de", "DMAX.de", "TLC.de", "ComedyCentral.de",
+  "WeltderWunderTV.de", "kabeleinsDoku.de", "N24Doku.de", "Dokusat.de",
+  "AlexBerlin.de",
+]
+
+[[group]]
+title = "🌿 Природа"
+channels = [
+  { prefix = "DiscoveryChannel.", langs = ["ukr", "deu", "eng"], name = "Discovery Channel" },
+  { prefix = "DiscoveryScience", langs = ["ukr", "deu", "eng"], name = "Discovery Science" },
+  { id = "DiscoveryWorld.us", name = "Discovery World" },
+  { prefix = "NationalGeographic.", langs = ["ukr", "deu", "eng"], name = "National Geographic" },
+  { prefix = "NationalGeographicWild", langs = ["ukr", "deu", "eng"], name = "Nat Geo Wild" },
+  { prefix = "AnimalPlanet.", langs = ["ukr", "deu", "eng"], name = "Animal Planet" },
+  { id = "BBCEarth.uk", name = "BBC Earth" },
+  { prefix = "ViasatNature.", langs = ["ukr", "deu", "eng"], name = "Viasat Nature" },
+  { id = "LoveNature.ca", exclude_feeds = ["4K", "4KCzechia", "Czechia"], name = "Love Nature" },
+  { id = "WildEarth.za" },
+  { id = "TerraMaterWILD.de" },
+  { id = "RealWild.uk" },
+  { id = "NatureTime.ca" },
+  { id = "PBSNature.us" },
+  { names = ["Earth Touch"], name = "Earth Touch" },
+  { id = "INWILD.nl" },
+  { names = ["Wild Planet"], name = "Wild Planet" },
+  { id = "CuriosityNOW.de", names = ["Curiosity Now"], name = "Curiosity Now" },
+  { id = "StingrayNaturescape.ca", names = ["Naturescape"], name = "Stingray Naturescape" },
+  { id = "AdventureEarth.de" },
+  { names = ["Evolution Earth"], name = "Evolution Earth" },
+  { names = ["Nature Moments"], name = "Nature Moments" },
+]
+
+[[group]]
+title = "✨ 4K"
+scan = true
+scan_langs = ["ukr", "deu", "eng"]
+scan_exclude = ["Univision.us", "Public4KTV.np"]
+min_height = 2160
+channels = [
+  { id = "LoveNature.ca", feeds = ["4K"], name = "Love Nature 4K" },
+  { names = ["Ocean Vibes"], name = "Ocean Vibes" },
+  { id = "Clarity4K.us", name = "Clarity 4K" },
+  { names = ["Fireplace Vibes"], name = "Fireplace Vibes" },
+  { id = "Travelxp.in", feeds = ["4KHDR"], name = "Travelxp 4K HDR" },
+  { id = "BloombergTV.us", feeds = ["Plus"], name = "Bloomberg TV+ UHD" },
+]
+
+[[group]]
+title = "🎵 Музика"
+channels = [
+  { id = "M1.ua", name = "M1" },
+  { id = "M2.ua", name = "M2" },
+  { id = "UAMusic.ua", name = "UA Music" },
+  { id = "EUMusic.ua", name = "EU Music" },
+  { id = "4everMusic.ua", name = "4ever Music" },
+  { id = "Muzvar.ua", name = "Музвар" },
+  { id = "NASHEMusic.ua", name = "NASHE Music" },
+  { id = "InRatingTV.ua", name = "InRating TV" },
+  { id = "MegogoMusic.ua", name = "Megogo Music" },
+  "DeluxeMusic.de", "DeluxeDance.de", "DeluxeRap.de", "DeluxeLounge.de",
+  "MagentaMusik360.de", "OneMusicTelevision.de", "ZweiMusicTelevision.de", "FolxMusicTelevision.de",
+  "RockAntenne.de", "DASDING908.de",
+  { id = "SWR3VisualRadio.de", name = "SWR3" },
+  { id = "WDR1Live.de", name = "1LIVE" },
+  "MTVLive.us", "ClubbingTV.us", "Mezzo.fr", "MezzoLive.fr",
+  { id = "Now70s.uk", names = ["NOW 70's"], name = "Now 70s" },
+  { id = "Now80s.uk", names = ["Now 80's"], name = "Now 80s" },
+  { id = "Now90s00s.uk", name = "Now 90s00s" },
+  "StingrayHitList.ca", "StingrayClassicRock.ca", "StingrayRockAlternative.ca",
+  "StingrayClassica.ca", "StingrayDJAZZ.ca",
+  { id = "QelloConcertsbyStingray.ca", names = ["Qello Concerts"], name = "Qello Concerts" },
+]
+
+[[group]]
+title = "⚽ Спорт"
+channels = [
+  { id = "MEGOGOSport.ua", name = "MEGOGO Sport" },
+  { id = "SetantaSportsPlusUkraine.ua", name = "Setanta Sports+ Україна" },
+  { id = "SetantaSports.uk", langs = ["ukr"], name = "Setanta Sports" },
+  { id = "SuspilneSport.ua", name = "Суспільне Спорт" },
+  { id = "Sport1.ua", name = "Sport 1" },
+  { id = "Sport2.ua", name = "Sport 2" },
+  { id = "Sport3.ua", name = "Sport 3" },
+  { id = "Sport4.ua", name = "Sport 4" },
+  { id = "Sport5.ua", name = "Sport 5" },
+  { id = "Sport1Baltic.ua", name = "Sport 1 Baltic" },
+  { id = "MaincastSport.ua", name = "Maincast Sport" },
+  { id = "MaincastCybersport.ua", name = "Maincast Cybersport" },
+  { id = "DiviSport.ua", name = "DiviSport" },
+  { id = "UPLTV.ua", name = "УПЛ ТБ" },
+  { id = "DynamoKyivTV.ua", name = "Динамо Київ ТБ" },
+  { id = "Equalympic.ua", name = "Equalympic" },
+]
+
+[[group]]
+title = "🇺🇸 США"
+channels = [
+  "ABC.us", "NBC.us", "CBS.us",
+  { id = "Fox.us", name = "FOX" },
+  "PBS.us", "CNN.us",
+  { id = "FoxNewsChannel.us", name = "Fox News" },
+  "ABCNewsLive.us",
+  { id = "CBSNews247.us", name = "CBS News 24/7" },
+  "NBCNewsNOW.us",
+  { id = "BloombergTV.us", exclude_feeds = ["Plus"], name = "Bloomberg TV" },
+  "TheWeatherChannel.us", "FoxWeather.us",
+  { id = "MTV.us", name = "MTV" },
+]

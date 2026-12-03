@@ -1,0 +1,185 @@
+channel,group,status,via,resolution,bitrate_kbps,codec,hdr,host,streams_checked,tvg_id,url,note
+1+1 Україна,🇺🇦 Україна,blocked,,,,,,,1,1Plus1Ukraina.ua,,403 from DE and from UA
+1+1 International,🇺🇦 Україна,ok,de,1920x1080,,h264,,dash2.antik.sk,1,1Plus1International.ua@HD,https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8,
+2+2,🇺🇦 Україна,blocked,,,,,,,1,2Plus2.ua,,403 from DE and from UA
+ICTV,🇺🇦 Україна,blocked,,,,,,,1,ICTV.ua,,403 from DE and from UA
+ICTV2,🇺🇦 Україна,blocked,,,,,,,1,ICTV2.ua,,403 from DE and from UA
+СТБ,🇺🇦 Україна,blocked,,,,,,,1,STB.ua,,403 from DE and from UA
+Інтер,🇺🇦 Україна,blocked,,,,,,,1,Inter.ua,,403 from DE and from UA
+ТЕТ,🇺🇦 Україна,blocked,,,,,,,1,TET.ua,,403 from DE and from UA
+Новий канал,🇺🇦 Україна,blocked,,,,,,,1,NovyiChannel.ua,,403 from DE and from UA
+НТН,🇺🇦 Україна,ok,de,1280x720,3266,h264,,cdn15.live-tv.cloud,2,NTN.ua@SD,https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8,
+K1,🇺🇦 Україна,blocked,,,,,,,1,K1.ua,,403 from DE and from UA
+K2,🇺🇦 Україна,ok,de,1280x720,3178,h264,,cdn15.live-tv.cloud,2,K2.ua@SD,https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8,
+Мега,🇺🇦 Україна,ok,de,1280x720,3297,h264,,cdn15.live-tv.cloud,3,Mega.ua@SD,https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8,
+Перший,🇺🇦 Україна,ok,de,1920x1080,1000,h264,,api-tv.ipnet.ua,1,Pershyi.ua@SD,https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8,
+Суспільне Культура,🇺🇦 Україна,blocked,,,,,,,1,SuspilneKultura.ua,,403 from DE and from UA
+Суспільне Київ,🇺🇦 Україна,timeout,,,,,,,1,SuspilneKyiv.ua,,
+ОЦЕ,🇺🇦 Україна,blocked,,,,,,,1,OTSE.ua,,403 from DE and from UA
+Zoom,🇺🇦 Україна,blocked,,,,,,,1,Zoom.ua,,403 from DE and from UA
+One Planet,🇺🇦 Україна,blocked,,,,,,,2,OnePlanet.ua,,403 from DE and from UA
+Світ+,🇺🇦 Україна,blocked,,,,,,,1,SvitPlus.ua,,403 from DE and from UA
+ПлюсПлюс,🇺🇦 Україна,blocked,,,,,,,1,PLUSPLUS.ua,,403 from DE and from UA
+Піксель,🇺🇦 Україна,ok,de,1280x720,3313,h264,,cdn15.live-tv.cloud,2,PixelTV.ua@SD,https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8,
+Niki Kids,🇺🇦 Україна,blocked,,,,,,,1,NikiKids.ua,,403 from DE and from UA
+Чемодан TV,🇺🇦 Україна,blocked,,,,,,,1,ChemodanTV.ua,,403 from DE and from UA
+Еко TV,🇺🇦 Україна,ok,de,1920x1080,,h264,,ext.cdn.nashnet.tv,1,EkoTV.ua@SD,https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8,
+History Ukraine,🇺🇦 Україна,timeout,,,,,,,1,HistoryUkraine.ua,,
+Viasat History,🇺🇦 Україна,no-candidates,,,,,,,0,ViasatHistory.ua,,
+Viasat Explore,🇺🇦 Україна,timeout,,,,,,,1,ViasatExplore.ua,,
+Єдині новини (1+1 Марафон),📰 Новини,ok,de,1920x1080,,h264,,dash2.antik.sk,1,1Plus1Marafon.ua@SD,https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8,
+24 Канал,📰 Новини,ok,de,1280x720,2310,h264,,cdn15.live-tv.cloud,1,24Kanal.ua@SD,https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8,
+5 канал,📰 Новини,no-candidates,,,,,,,0,5канал,,
+Еспресо,📰 Новини,ok,de,1920x1080,1000,h264,,api-tv.ipnet.ua,3,EspresoTV.ua@SD,https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8,
+Київ,📰 Новини,ok,de,1920x1080,1000,h264,,api-tv.ipnet.ua,1,Kyiv.ua@SD,https://api-tv.ipnet.ua/api/v1/manifest/1293296300.m3u8,
+Рада,📰 Новини,ok,de,1280x720,3097,h264,,cdn15.live-tv.cloud,1,RadaTV.ua@SD,https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8,
+Новини.LIVE,📰 Новини,dead,,,,,,,1,NovynyLive.ua,,
+Обозреватель,📰 Новини,dead,,,,,,,1,ObozrevatelTV.ua,,
+Апостроф TV,📰 Новини,no-candidates,,,,,,,0,апострофtv,,
+Армія TV,📰 Новини,ok,de,1920x1080,10190,h264,,195.54.52.40,2,ArmyTV.ua@SD,http://195.54.52.40/test/index.m3u8,
+I-UA.tv,📰 Новини,dead,,,,,,,1,IUAtv.ua,,
+tagesschau24,📰 Новини,ok,de,1280x720,4224,h264,,tagesschau.akamaized.net,1,tagesschau24.de@SD,https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8,
+phoenix,📰 Новини,ok,de,1280x720,4504,h264,,zdf-hls-19.akamaized.net,1,phoenix.de@HD,https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8,
+WELT,📰 Новини,ok,de,720x576,,h264,,dash4.antik.sk,1,WELT.de@SD,https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8,
+n-tv,📰 Новини,ok,de,720x576,,h264,,dash4.antik.sk,1,ntv.de@SD,https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8,
+DW English,📰 Новини,ok,de,1920x1080,6221,h264,,dwamdstream102.akamaized.net,10,DW.de@English,https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8,
+Euronews English,📰 Новини,ok,de,1280x720,4007,h264,,cdn-euronews.akamaized.net,7,EuronewsEnglish.fr@SD,https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8,
+Euronews Deutsch,📰 Новини,ok,de,1280x720,4007,h264,,575b7833.wurl.com,3,EuronewsGerman.fr@SD,https://575b7833.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0RldXRzY2hfSExT/playlist.m3u8,
+France 24 English,📰 Новини,ok,de,1920x1080,6348,h264,,freem3u.xyz,15,France24.fr@English,https://freem3u.xyz/api/live/play.m3u8?vid=96,
+BBC News,📰 Новини,ok,de,1920x1080,4912,h264,,b638a299.wurl.com,21,BBCNews.uk@NorthAmerica,https://b638a299.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/playlist.m3u8,
+Sky News,📰 Новини,ok,de,720x576,,h264,,dash4.antik.sk,1,SkyNews.ie@SD,https://dash4.antik.sk/live/test_skynews/playlist.m3u8,
+Al Jazeera English,📰 Новини,ok,de,1920x1080,6128,h264,,live-hls-apps-aje-fa.getaj.net,11,AlJazeera.qa@English,https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8,
+CNN International,📰 Новини,ok,de,1920x1080,8914,h264,,d3bp6dwmpbdajl.cloudfront.net,6,CNNInternational.us@Europe,https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8,
+Das Erste,🇩🇪 Deutschland,ok,de,1920x1080,8501,h264,,daserste-live.ard-mcdn.de,2,DasErste.de@HD,https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8,
+ZDF,🇩🇪 Deutschland,ok,de,1280x720,4504,h264,,zdf-hls-15.akamaized.net,3,ZDF.de@SD,https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8,
+3sat,🇩🇪 Deutschland,ok,de,1280x720,4504,h264,,zdf-hls-18.akamaized.net,2,3sat.de@SD,https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8,
+arte,🇩🇪 Deutschland,ok,de,1280x720,3150,h264,,artesimulcast.akamaized.net,2,arte.de@SD,https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8,
+ZDFneo,🇩🇪 Deutschland,ok,de,1280x720,5192,h264,,r.eu.cdn-redge.media,3,ZDFneo.de@SD,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8,
+ZDFinfo,🇩🇪 Deutschland,ok,de,1280x720,5192,h264,,r.eu.cdn-redge.media,2,ZDFinfo.de@SD,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8,
+ARD-alpha,🇩🇪 Deutschland,ok,de,1920x1080,8501,h264,,mcdn.br.de,2,ARDalpha.de@SD,https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8,
+KiKA,🇩🇪 Deutschland,ok,de,1920x1080,6125,h264,,kikahls.akamaized.net,3,KiKA.de@SD,https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8,
+BR Fernsehen,🇩🇪 Deutschland,ok,de,1920x1080,8501,h264,,mcdn.br.de,2,BRFernsehen.de@Nord,https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8,
+hr-fernsehen,🇩🇪 Deutschland,ok,de,1280x720,5491,h264,,hrhls.akamaized.net,2,hrfernsehen.de@SD,https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8,
+MDR Fernsehen,🇩🇪 Deutschland,ok,de,1920x1080,8501,h264,,mdrtvsnhls.akamaized.net,4,MDRFernsehen.de@Sachsen,https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8,
+NDR Fernsehen,🇩🇪 Deutschland,ok,de,1920x1080,6521,h264,,mcdn.ndr.de,4,NDRFernsehen.de@Hamburg,https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8,
+rbb Fernsehen,🇩🇪 Deutschland,ok,de,1920x1080,8501,h264,,rbb-hls-berlin.akamaized.net,3,rbbFernsehen.de@Berlin,https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/index.m3u8,
+SR Fernsehen,🇩🇪 Deutschland,ok,de,1280x720,4224,h264,,srfs.akamaized.net,1,SRFernsehen.de@SD,https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8,
+SWR Fernsehen,🇩🇪 Deutschland,ok,de,1920x1080,6521,h264,,swrbwd-hls.akamaized.net,3,SWRFernsehenBadenWurttemberg.de@SD,https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8,
+WDR Fernsehen,🇩🇪 Deutschland,ok,de,1920x1080,8501,h264,,wdr-live.ard-mcdn.de,13,WDRFernsehen.de@Koln,https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8,
+Radio Bremen Fernsehen,🇩🇪 Deutschland,ok,de,1920x1080,6521,h264,,rbhlslive.akamaized.net,1,RadioBremenFernsehen.de@SD,https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8,
+ProSieben,🇩🇪 Deutschland,ok,de,1920x1080,,h264,,dash4.antik.sk,1,ProSieben.de@SD,https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8,
+RTL,🇩🇪 Deutschland,ok,de,720x576,,h264,,dash4.antik.sk,1,RTL.de@SD,https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8,
+VOX,🇩🇪 Deutschland,ok,de,720x576,,h264,,dash4.antik.sk,1,VOX.de@SD,https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8,
+sixx,🇩🇪 Deutschland,ok,de,1920x1080,,h264,,dash4.antik.sk,1,sixx.de@SD,https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8,
+kabel eins,🇩🇪 Deutschland,ok,de,1920x1080,,h264,,dash4.antik.sk,1,kabeleins.de@SD,https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8,
+RTL Zwei,🇩🇪 Deutschland,ok,de,720x576,1420,h264,,s6.hopslan.com,3,RTLZwei.de@HD,https://s6.hopslan.com/rtl2q/index.m3u8,
+SAT.1,🇩🇪 Deutschland,no-candidates,,,,,,,0,SAT1.de,,
+SAT.1 Gold,🇩🇪 Deutschland,ok,de,720x576,,h264,,dash4.antik.sk,1,SAT1Gold.de@SD,https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8,
+ProSieben Maxx,🇩🇪 Deutschland,ok,de,720x576,1290,h264,,s6.hopslan.com,1,ProSiebenMaxx.de@SD,https://s6.hopslan.com/pro7maxxX/index.m3u8,
+TELE 5,🇩🇪 Deutschland,ok,de,720x576,1290,h264,,s6.hopslan.com,1,TELE5.de@SD,https://s6.hopslan.com/tele5X/index.m3u8,
+Nitro,🇩🇪 Deutschland,ok,de,720x576,,h264,,dash4.antik.sk,1,Nitro.de@SD,https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8,
+RTLup,🇩🇪 Deutschland,ok,de,720x576,1420,h264,,s6.hopslan.com,1,RTLup.de@SD,https://s6.hopslan.com/rtltupz/index.m3u8,
+Voxup,🇩🇪 Deutschland,ok,de,720x576,1420,h264,,s6.hopslan.com,1,Voxup.de@SD,https://s6.hopslan.com/voxupz/index.m3u8,
+DMAX,🇩🇪 Deutschland,ok,de,720x576,1290,h264,,s6.hopslan.com,2,DMAX.de@HD,https://s6.hopslan.com/dmaxX/index.m3u8,
+TLC,🇩🇪 Deutschland,ok,de,720x576,1270,h264,,s6.hopslan.com,1,TLC.de@SD,https://s6.hopslan.com/tlcX/index.m3u8,
+Comedy Central,🇩🇪 Deutschland,ok,de,640x360,,h264,,ma.anixa.tv,1,ComedyCentral.de@SD,https://ma.anixa.tv/clips/stream/comedy_central/playlist.php,
+Welt der Wunder TV,🇩🇪 Deutschland,ok,de,1920x1080,2881,h264,,wdw.iptv-playoutcenter.de,1,WeltderWunderTV.de@SD,https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8,
+kabel eins Doku,🇩🇪 Deutschland,ok,de,720x576,1280,h264,,s6.hopslan.com,1,kabeleinsDoku.de@SD,https://s6.hopslan.com/dokuX/index.m3u8,
+N24 Doku,🇩🇪 Deutschland,ok,de,1280x720,3321,h264,,jmp2.uk,1,N24Doku.de@SD,https://jmp2.uk/plu-60080e8a4bf36000076a81b1.m3u8,
+Dokusat,🇩🇪 Deutschland,ok,de,1920x1080,2593,h264,,muc3.iptv-playoutcenter.de,1,Dokusat.de@SD,https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8,
+Alex Berlin,🇩🇪 Deutschland,ok,de,1920x1080,4192,h264,,alex-stream.rosebud-media.de,1,AlexBerlin.de@SD,https://alex-stream.rosebud-media.de/bounce/alexlivetv50.smil/index.m3u8,
+Discovery Channel,🌿 Природа,blocked,,,,,,,1,DiscoveryChannel.,,403 from DE and from US
+Discovery Science,🌿 Природа,no-candidates,,,,,,,0,DiscoveryScience,,
+Discovery World,🌿 Природа,ok,de,1920x1080,3384,h264,,209.61.12.77,3,DiscoveryWorld.us@LatinAmerica,http://209.61.12.77:9000/play/a08v/index.m3u8,
+National Geographic,🌿 Природа,ok,de,1920x1080,6112,h264,,92.114.85.87,4,NationalGeographic.pl@SD,http://92.114.85.87:8006/play/a00a/index.m3u8,
+Nat Geo Wild,🌿 Природа,timeout,,,,,,,2,NationalGeographicWild,,
+Animal Planet,🌿 Природа,ok,de,1920x1080,4850,h264,,23.237.104.106,1,AnimalPlanet.us@East,http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8,
+BBC Earth,🌿 Природа,ok,de,1920x1080,6046,h264,,aegis-cloudfront-1.tubi.video,10,BBCEarth.uk@US,https://aegis-cloudfront-1.tubi.video/bb1fc6ad-9948-42ea-aaf3-20acfcdeecac/playlist.m3u8,
+Viasat Nature,🌿 Природа,no-candidates,,,,,,,0,ViasatNature.,,
+Love Nature,🌿 Природа,ok,de,1920x1080,5870,h264,,mumbai-edge.smartplaytv.in,6,LoveNature.ca@HD,https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8,
+WildEarth,🌿 Природа,ok,de,1920x1080,5254,h264,,wildearth-xumo.amagi.tv,6,WildEarth.za@SD,https://wildearth-xumo.amagi.tv/master.m3u8,
+Terra Mater WILD,🌿 Природа,ok,de,1920x1080,4362,h264,,53ff3982.wurl.com,2,TerraMaterWILD.de@German,https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8,
+Real Wild,🌿 Природа,ok,de,1920x1080,6046,h264,,lds-realwild-rakuten.amagi.tv,5,RealWild.uk@SD,https://lds-realwild-rakuten.amagi.tv/playlist.m3u8,
+NatureTime,🌿 Природа,ok,de,1920x1080,5252,h264,,amg00090-amgnaturetimeemea-rakuten.amagi.tv,12,NatureTime.ca@ES,https://amg00090-amgnaturetimeemea-rakuten.amagi.tv/playlist.m3u8,
+PBS Nature,🌿 Природа,ok,de,1280x720,3321,h264,,jmp2.uk,4,PBSNature.us@SD,https://jmp2.uk/plu-640a64bd73e013000893d4e0.m3u8,
+Earth Touch,🌿 Природа,ok-us,us,1920x1080,5129,,,amg01823-earthtouch-amg01823c1-samsung-gb-862.playouts.now.amagi.tv,1,,https://amg01823-earthtouch-amg01823c1-samsung-gb-862.playouts.now.amagi.tv/playlist/amg01823-earthtouch-earthtouch-samsunggb/playlist.m3u8,ffprobe failed: https://amg01823-earthtouch-amg01823c1-samsung-gb-862.playouts.now.amagi.tv/ts-u
+INWILD,🌿 Природа,ok,de,1920x1080,6046,h264,,amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv,4,INWILD.nl@SD,https://amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv/playlist.m3u8,
+Wild Planet,🌿 Природа,ok,de,1920x1080,6046,h264,,d1h8whhtg5u7om.cloudfront.net,1,,https://d1h8whhtg5u7om.cloudfront.net/WildPlanet_GB.m3u8,
+Curiosity Now,🌿 Природа,ok,de,1920x1080,4800,h264,,eafbca58.wurl.com,3,CuriosityNOW.de@EN,https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8,
+Stingray Naturescape,🌿 Природа,ok,de,1920x1080,5711,h264,,lotus.stingray.com,4,StingrayNaturescape.ca@SD,https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8,
+Adventure Earth,🌿 Природа,ok,de,1920x1080,4403,h264,,a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com,3,AdventureEarth.de@SD,https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8,
+Evolution Earth,🌿 Природа,ok-us,us,1920x1080,6046,h264,,amg00276-amg00276c15-samsung-gb-3790.playouts.now.amagi.tv,1,,https://amg00276-amg00276c15-samsung-gb-3790.playouts.now.amagi.tv/playlist.m3u8,
+Nature Moments,🌿 Природа,ok,de,1920x1080,6046,,,amg00090-blueantllc-naturemomentsuhd-vizious-b0xck.amagi.tv,1,,https://amg00090-blueantllc-naturemomentsuhd-vizious-b0xck.amagi.tv/playlist/amg00090-blueantllc-naturemomentsuhd-vizious/playlist.m3u8,ffprobe failed: https://amg00090-blueantllc-naturemomentsuhd-vizious-b0xck.amagi.tv/ts-us-e2-n1/
+Love Nature 4K,✨ 4K,ok,de,3840x2160,11719,hevc,,pb-ehs1glsha1juy.akamaized.net,1,LoveNature.ca@4K,https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8,
+Ocean Vibes,✨ 4K,ok,de,3840x2160,11623,hevc,,pb-vt93jy06rfty1.akamaized.net,1,,https://pb-vt93jy06rfty1.akamaized.net/SONOS45.m3u8,
+Clarity 4K,✨ 4K,ok-us,us,3840x2160,18058,hevc,,pb-qyrvophnifz47.akamaized.net,1,Clarity4K.us@SD,https://pb-qyrvophnifz47.akamaized.net/Clarity_4K.m3u8,
+Fireplace Vibes,✨ 4K,ok,de,3840x2160,18058,hevc,,d21izs34d0y5tl.cloudfront.net,2,,https://d21izs34d0y5tl.cloudfront.net/Fireplace_4K_SONO20.m3u8,
+Travelxp 4K HDR,✨ 4K,geo,,,,,,,1,Travelxp.in,,403/451 from DE; likely region: in
+Bloomberg TV+ UHD,✨ 4K,ok,de,3840x2160,10000,hevc,,d8975dc3.wurl.com,11,BloombergTV.us@Plus,https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8,
+FunBox UHD,✨ 4K,below-min,,,,,,,1,FunBoxUHD.nl@SD,,works but below 2160p
+BBC UHD 4,✨ 4K,dead,,,,,,,1,BBCUHD4.uk@SD,,
+4K Travel TV,✨ 4K,below-min,,,,,,,1,4ktraveltv,,works but below 2160p
+M1,🎵 Музика,blocked,,,,,,,2,M1.ua,,403 from DE and from UA
+M2,🎵 Музика,blocked,,,,,,,1,M2.ua,,403 from DE and from UA
+UA Music,🎵 Музика,blocked,,,,,,,1,UAMusic.ua,,403 from DE and from UA
+EU Music,🎵 Музика,blocked,,,,,,,1,EUMusic.ua,,403 from DE and from UA
+4ever Music,🎵 Музика,blocked,,,,,,,1,4everMusic.ua,,403 from DE and from UA
+Музвар,🎵 Музика,ok,de,1280x720,2794,h264,,cdn15.live-tv.cloud,1,Muzvar.ua@SD,https://cdn15.live-tv.cloud/ua_infinitas_tv/muzvar-abr/playlist.m3u8,
+NASHE Music,🎵 Музика,ok,de,1280x720,3422,h264,,cdn15.live-tv.cloud,1,NASHEMusic.ua@SD,https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8,
+InRating TV,🎵 Музика,blocked,,,,,,,1,InRatingTV.ua,,403 from DE and from UA
+Megogo Music,🎵 Музика,ok,de,1920x1080,,h264,,ext.cdn.nashnet.tv,1,MegogoMusic.ua@SD,https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8,
+Deluxe Music,🎵 Музика,ok,de,1280x720,3221,h264,,sdn-global-live-streaming-packager-cache.3qsdn.com,1,DeluxeMusic.de@SD,https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8,
+Deluxe Dance,🎵 Музика,ok,de,1920x1080,5078,h264,,sdn-global-live-streaming-packager-cache.3qsdn.com,1,DeluxeDance.de@SD,https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8,
+Deluxe Rap,🎵 Музика,ok,de,1920x1080,5078,h264,,sdn-global-live-streaming-packager-cache.3qsdn.com,1,DeluxeRap.de@SD,https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8,
+Deluxe Lounge,🎵 Музика,ok,de,1280x720,2128,h264,,jmp2.uk,1,DeluxeLounge.de@SD,https://jmp2.uk/stvp-CHAJ0500413A,
+MagentaMusik 360,🎵 Музика,blocked,,,,,,,1,MagentaMusik360.de,,403 from DE and from DE
+One Music Television,🎵 Музика,ok,de,1920x1080,,h264,,oneapp.b-cdn.net,1,OneMusicTelevision.de@SD,https://oneapp.b-cdn.net/1080p/index.m3u8,
+Zwei Music Television,🎵 Музика,ok,de,1920x1080,,h264,,zweiapp.b-cdn.net,1,ZweiMusicTelevision.de@SD,https://zweiapp.b-cdn.net/1080p/index.m3u8,
+Folx Music Television,🎵 Музика,ok,de,1920x1080,,h264,,folxapp.b-cdn.net,1,FolxMusicTelevision.de@SD,https://folxapp.b-cdn.net/1080p/index.m3u8,
+Rock Antenne,🎵 Музика,audio-only,,,,,,,1,RockAntenne.de,,
+DASDING 90.8,🎵 Музика,ok,de,1920x1080,8501,h264,,swrdasdingvr-hls.akamaized.net,1,DASDING908.de@SD,https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8,
+SWR3,🎵 Музика,ok,de,1920x1080,8501,h264,,swrswr3vr-hls.akamaized.net,1,SWR3VisualRadio.de@SD,https://swrswr3vr-hls.akamaized.net/hls/live/2018683/swr3vr/master.m3u8,
+1LIVE,🎵 Музика,ok,de,1920x1080,8501,h264,,wdrfs247.akamaized.net,2,WDR1Live.de@SD,https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8,
+MTV Live,🎵 Музика,ok,de,1920x1080,5960,h264,,23.237.104.106,1,MTVLive.us@SD,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8,
+Clubbing TV,🎵 Музика,ok,de,1280x720,5105,h264,,a-cdn.klowdtv.com,2,ClubbingTV.us@UK,https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8,
+Mezzo,🎵 Музика,geo,,,,,,,2,Mezzo.fr,,403/451 from DE; likely region: fr
+Mezzo Live,🎵 Музика,ok,de,1920x1080,,h264,,45.84.187.172,3,MezzoLive.fr@SD,http://45.84.187.172:3001/udp/239.10.10.76:5000,
+Now 70s,🎵 Музика,ok,de,1280x720,3802,h264,,lightning-now70s-samsungnz.amagi.tv,6,Now70s.uk@SD,https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8,
+Now 80s,🎵 Музика,ok,de,1920x1080,4717,h264,,lightning-now80s-samsungnz.amagi.tv,8,Now80s.uk@SD,https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8,
+Now 90s00s,🎵 Музика,ok,de,1280x720,3321,h264,,jmp2.uk,6,Now90s00s.uk@Poland,https://jmp2.uk/plu-660c209e19ca71000846cf38.m3u8,
+Stingray Hit List,🎵 Музика,ok,de,1920x1080,1791,h264,,lotus.stingray.com,2,StingrayHitList.ca@SD,https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8,
+Stingray Classic Rock,🎵 Музика,ok,de,1920x1080,1791,h264,,lotus.stingray.com,1,StingrayClassicRock.ca@SD,https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8,
+Stingray Rock Alternative,🎵 Музика,ok,de,1920x1080,1791,h264,,lotus.stingray.com,1,StingrayRockAlternative.ca@SD,https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8,
+Stingray Classica,🎵 Музика,ok,de,1920x1080,5711,h264,,lotus.stingray.com,2,StingrayClassica.ca@SD,https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8,
+Stingray DJAZZ,🎵 Музика,ok,de,1920x1080,5711,h264,,lotus.stingray.com,2,StingrayDJAZZ.ca@SD,https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8,
+Qello Concerts,🎵 Музика,ok,de,1920x1080,5711,h264,,lotus.stingray.com,4,QelloConcertsbyStingray.ca@SD,https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8,
+MEGOGO Sport,⚽ Спорт,dead,,,,,,,1,MEGOGOSport.ua,,
+Setanta Sports+ Україна,⚽ Спорт,blocked,,,,,,,1,SetantaSportsPlusUkraine.ua,,403 from DE and from UA
+Setanta Sports,⚽ Спорт,geo,,,,,,,1,SetantaSports.uk,,403/451 from DE; likely region: uk
+Суспільне Спорт,⚽ Спорт,blocked,,,,,,,1,SuspilneSport.ua,,403 from DE and from UA
+Sport 1,⚽ Спорт,blocked,,,,,,,1,Sport1.ua,,403 from DE and from UA
+Sport 2,⚽ Спорт,blocked,,,,,,,1,Sport2.ua,,403 from DE and from UA
+Sport 3,⚽ Спорт,blocked,,,,,,,1,Sport3.ua,,403 from DE and from UA
+Sport 4,⚽ Спорт,blocked,,,,,,,1,Sport4.ua,,403 from DE and from UA
+Sport 5,⚽ Спорт,blocked,,,,,,,1,Sport5.ua,,403 from DE and from UA
+Sport 1 Baltic,⚽ Спорт,blocked,,,,,,,1,Sport1Baltic.ua,,403 from DE and from UA
+Maincast Sport,⚽ Спорт,blocked,,,,,,,2,MaincastSport.ua,,403 from DE and from UA
+Maincast Cybersport,⚽ Спорт,blocked,,,,,,,1,MaincastCybersport.ua,,403 from DE and from UA
+DiviSport,⚽ Спорт,blocked,,,,,,,1,DiviSport.ua,,403 from DE and from UA
+УПЛ ТБ,⚽ Спорт,timeout,,,,,,,1,UPLTV.ua,,
+Динамо Київ ТБ,⚽ Спорт,blocked,,,,,,,1,DynamoKyivTV.ua,,403 from DE and from UA
+Equalympic,⚽ Спорт,blocked,,,,,,,1,Equalympic.ua,,403 from DE and from UA
+ABC,🇺🇸 США,ok,de,1920x1080,6046,h264,,amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv,34,ABC.us@KAAL,https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8,
+NBC,🇺🇸 США,ok,de,1920x1080,6735,h264,,content.uplynk.com,35,NBC.us@KRISTV,https://content.uplynk.com/channel/e72660594b7a4182982af1690609683d.m3u8,
+CBS,🇺🇸 США,ok,de,1920x1080,7650,h264,,fuel-streaming-prod01.fuelmedia.io,26,CBS.us@KWTVDT,https://fuel-streaming-prod01.fuelmedia.io/v1/sem/e48409e7-672d-42f2-b5e0-ebb6744b0425.m3u8,
+FOX,🇺🇸 США,ok,de,1920x1080,7619,h264,,pubads.g.doubleclick.net,36,Fox.us@WFXT,https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8,
+PBS,🇺🇸 США,ok,de,1920x1080,5314,h264,,kqeddt2.lls.pbs.org,11,PBS.us@KQED,https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8,
+CNN,🇺🇸 США,ok,de,1280x720,1730,h264,,tvsen6.aynaott.com,3,CNN.us@SD,https://tvsen6.aynaott.com/cnn/index.m3u8,
+Fox News,🇺🇸 США,ok,de,960x540,,h264,,p14.usnlive.com,2,FoxNewsChannel.us@SD,https://p14.usnlive.com/stream/foxnews.m3u8,
+ABC News Live,🇺🇸 США,ok,de,1280x720,3321,h264,,jmp2.uk,2,ABCNewsLive.us@SD,https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8,
+CBS News 24/7,🇺🇸 США,ok,de,1280x720,3321,h264,,jmp2.uk,12,CBSNews247.us@SD,https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8,
+NBC News NOW,🇺🇸 США,ok,de,1920x1080,5254,h264,,d1si3n1st4nkgb.cloudfront.net,6,NBCNewsNOW.us@SD,https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001,
+Bloomberg TV,🇺🇸 США,ok,de,1920x1080,6000,h264,,86ebec83.wurl.com,12,BloombergTV.us@Plus-Poland,https://86ebec83.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0Jsb29tYmVyZ1RWUGx1c19ITFM/playlist.m3u8,
+The Weather Channel,🇺🇸 США,ok,de,1920x1080,,h264,,twcprod-live.twc-tv.com,2,TheWeatherChannel.us@SD,https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8,
+Fox Weather,🇺🇸 США,ok,de,1920x1080,5701,,,amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv,8,FoxWeather.us@KTVU,https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8,ffprobe failed: https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/ts-us-w2
+MTV,🇺🇸 США,ok,de,1920x1080,5040,h264,,23.237.104.106,1,MTV.us@East,http://23.237.104.106:8080/USA_MTV/index.m3u8,
