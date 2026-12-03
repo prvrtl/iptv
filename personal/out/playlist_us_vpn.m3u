@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="Earth Touch [US]" tvg-logo="" group-title="🌿 Природа",Earth Touch [US]
+https://amg01823-earthtouch-amg01823c1-samsung-gb-862.playouts.now.amagi.tv/playlist/amg01823-earthtouch-earthtouch-samsunggb/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Evolution Earth [US]" tvg-logo="" group-title="🌿 Природа",Evolution Earth [US]
+https://amg00276-amg00276c15-samsung-gb-3790.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Clarity4K.us@SD" tvg-name="Clarity 4K [US]" tvg-logo="https://i.imgur.com/M87kbVk.png" group-title="✨ 4K",Clarity 4K [US]
+https://pb-qyrvophnifz47.akamaized.net/Clarity_4K.m3u8
